@@ -1,6 +1,9 @@
-Decide on Name: Ruzivo?
+Decide on Name: 
+
+Ruzivo?
 
 Decide Duties:
+
 Data:
 - get at least 3 full objects for each model
 Backend:

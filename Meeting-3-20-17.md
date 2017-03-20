@@ -1,5 +1,9 @@
+# Decide on Project?
+Makeup or Stocks?
+
 # Decide on Name:
 Ruzivo?
+glamrous.me?
 
 # Decide Duties:
 
@@ -24,6 +28,10 @@ Mysql or Postgres?
 - Yahoo for Financial
 - Crunchbase for Company/People information
 - EventRegistry for News
+
+or
+
+- http://makeup-api.herokuapp.com/
 
 # Decide on Database Structure:
 ## Company:
@@ -60,6 +68,29 @@ Mysql or Postgres?
 - Change in Percent
 - Percent Change
 - Year Range
+
+
+
+## Brand
+- name
+- list(product)
+- list(category)
+
+## Category
+- name
+- list(brand)
+- list(product)
+
+## Product
+- name
+- object(brand)
+- object(category)
+- object(tag)
+
+## Tag
+- name
+- list(brand)
+- list(product)
 
 # Decide on Host: 
 Amazon or Google?

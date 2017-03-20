@@ -21,7 +21,7 @@ glamrous.me
 - paper ( EVERYONE )
 
 # Decide on Database: 
-Mysql or Postgres?
+Postgres
 
 # Decide on APIs:
 - http://makeup-api.herokuapp.com/
@@ -29,26 +29,38 @@ Mysql or Postgres?
 # Decide on Database Structure:
 ## Brand
 - name
+- average price
+- average rating
+- image
 - list(product)
 - list(category)
 
-## Category
+## Type
 - name
+- has_sub_type
+- list(type)
 - list(brand)
 - list(product)
 
 ## Product
 - name
+- price
+- image_link
+- product_link
+- website_link
+- description
+- rating
+- product_colors
 - object(brand)
-- object(category)
+- object(type)
 - object(tag)
 
 ## Tag
 - name
+- average price
+- image
 - list(brand)
 - list(product)
 
 # Decide on Host: 
 Google
-
-

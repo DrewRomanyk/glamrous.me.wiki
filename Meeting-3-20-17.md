@@ -21,34 +21,34 @@ Ruzivo?
 Mysql or Postgres?
 
 # Decide on APIs:
-Yahoo for Financial
-Crunchbase for Company/People information
-EventRegistry for News
+- Yahoo for Financial
+- Crunchbase for Company/People information
+- EventRegistry for News
 
 # Decide on Database Structure:
 ## Company:
 - Name
 - Domain Name
 - Location
-- List<Stock>
-- List<News>
+- List(Stock)
+- List(News)
 ## People:
 - Name
 - Position
 - Location
-- List<Stocks>
-- List<News>
+- List(Stock)
+- List(News)
 ## News:
 - Title
 - Date
 - uri
 - Image
 - Details
-- List<Company>
-- List<People>
+- List(Company)
+- List(People)
 ## Stock:
-- Object<Company>
-- List<People>
+- Object(Company)
+- List(People)
 - Ask Price
 - Avg Daily Volume
 - Currency

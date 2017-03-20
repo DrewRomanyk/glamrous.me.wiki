@@ -1,0 +1,61 @@
+Decide on Name: Ruzivo?
+
+Decide Duties:
+Data:
+- get at least 3 full objects for each model
+Backend:
+- Apiary
+- Tests
+Frontend:
+- create static pages for data
+Other:
+- Setup Server
+- paper ( EVERYONE )
+
+Decide on Database: Mysql or Postgres?
+
+Decide on APIs:
+Yahoo for Financial
+Crunchbase for Company/People information
+EventRegistry for News
+
+Decide on Database Structure:
+Company:
+- Name
+- Domain Name
+- Location
+- List<Stock>
+- List<News>
+People:
+- Name
+- Position
+- Location
+- List<Stocks>
+- List<News>
+News:
+- Title
+- Date
+- uri
+- Image
+- Details
+- List<Company>
+- List<People>
+Stock:
+- Object<Company>
+- List<People>
+- Ask Price
+- Avg Daily Volume
+- Currency
+- Days Low
+- Days High
+- Year Low
+- Year High
+- Percent Change From Fifty Day Moving Average
+- Change in Percent
+- Percent Change
+- Year Range
+
+Decide on Host: Amazon or Google?
+* AWS might be better on resumes?
+
+

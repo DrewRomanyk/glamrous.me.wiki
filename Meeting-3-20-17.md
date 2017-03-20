@@ -1,43 +1,43 @@
-###Decide on Name:###
+# Decide on Name:
 Ruzivo?
 
-###Decide Duties:###
+# Decide Duties:
 
-#Data:#
+## Data:
 - get at least 3 full objects for each model
 
-#Backend:#
+## Backend:
 - Apiary
 - Tests
 
-#Frontend:#
+## Frontend:
 - create static pages for data
 
-#Other:#
+## Other:
 - Setup Server
 - paper ( EVERYONE )
 
-###Decide on Database:### Mysql or Postgres?
+# Decide on Database: Mysql or Postgres?
 
-Decide on APIs:
+# Decide on APIs:
 Yahoo for Financial
 Crunchbase for Company/People information
 EventRegistry for News
 
-Decide on Database Structure:
-Company:
+# Decide on Database Structure:
+## Company:
 - Name
 - Domain Name
 - Location
 - List<Stock>
 - List<News>
-People:
+## People:
 - Name
 - Position
 - Location
 - List<Stocks>
 - List<News>
-News:
+## News:
 - Title
 - Date
 - uri
@@ -45,7 +45,7 @@ News:
 - Details
 - List<Company>
 - List<People>
-Stock:
+## Stock:
 - Object<Company>
 - List<People>
 - Ask Price
@@ -60,7 +60,7 @@ Stock:
 - Percent Change
 - Year Range
 
-Decide on Host: Amazon or Google?
+# Decide on Host: Amazon or Google?
 * AWS might be better on resumes?
 
 

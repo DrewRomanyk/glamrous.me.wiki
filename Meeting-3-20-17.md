@@ -17,7 +17,8 @@ Ruzivo?
 - Setup Server
 - paper ( EVERYONE )
 
-# Decide on Database: Mysql or Postgres?
+# Decide on Database: 
+Mysql or Postgres?
 
 # Decide on APIs:
 Yahoo for Financial
@@ -60,7 +61,8 @@ EventRegistry for News
 - Percent Change
 - Year Range
 
-# Decide on Host: Amazon or Google?
+# Decide on Host: 
+Amazon or Google?
 * AWS might be better on resumes?
 
 

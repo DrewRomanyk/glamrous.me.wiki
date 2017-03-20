@@ -33,7 +33,7 @@ Postgres
 - average rating
 - image
 - list(product)
-- list(category)
+- list(type)
 
 ## Type
 - name

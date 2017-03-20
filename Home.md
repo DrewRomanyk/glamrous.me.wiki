@@ -1,1 +1,1 @@
-Welcome to the ruzivo wiki!
+Welcome to the glamrous wiki!

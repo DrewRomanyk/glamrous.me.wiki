@@ -53,7 +53,7 @@ Postgres
 - product_colors
 - object(brand)
 - object(type)
-- object(tag)
+- list(tag)
 
 ## Tag
 - name
